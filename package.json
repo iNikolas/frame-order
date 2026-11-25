@@ -1,0 +1,37 @@
+{
+  "name": "frame-order",
+  "version": "1.0.0",
+  "description": "Someone has shuffled the frames of every video in our archive. Put them back in order.",
+  "homepage": "https://github.com/iNikolas/frame-order.git#readme",
+  "bugs": {
+    "url": "https://github.com/iNikolas/frame-order.git/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iNikolas/frame-order.git.git"
+  },
+  "license": "MIT",
+  "author": "Mykola Lebid",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node --env-file=.env build/src/index.js",
+    "predev": "npm run download-model",
+    "dev": "npx tsx --env-file=.env src/index.ts",
+    "prepare-dataset": "npx tsx --env-file=.env src/scripts/prepare-dataset.ts",
+    "download-model": "npx tsx --env-file=.env src/scripts/download-model.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "gts lint",
+    "clean": "gts clean",
+    "build": "tsc",
+    "fix": "gts fix"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "gts": "^7.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3"
+  }
+}
