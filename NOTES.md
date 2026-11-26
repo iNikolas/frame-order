@@ -1,3 +1,5 @@
+My solution code for Bank Puzzle **BankPuzzle-bnrac3439cii-1**
+
 # Notes
 
 ## 1. Extract Image Embeddings
